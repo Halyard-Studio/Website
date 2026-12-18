@@ -184,6 +184,13 @@ footer p{margin:6px 0}
   .promise{padding:56px 24px}
   .btn{flex:1 1 100%}
 }
+.shots{margin-top:28px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.shot{margin:0;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.shot img{display:block;width:100%;height:auto}
+.shot figcaption{padding:14px 18px;font-size:14px;color:var(--muted,#9aa4ad)}
+.shot figcaption b{color:#fff;font-weight:600}
+.shot.wide{grid-column:1/-1}
+@media(max-width:760px){.shots{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -258,6 +265,13 @@ footer p{margin:6px 0}
         <div class="small rv"><h3>Set up in game</h3><p>Place a till, storage and stock points with the admin tablet. Every label can be renamed for your city.</p></div>
       </div>
     </div>
+    <div class="shots">
+      <figure class="shot wide rv"><a href="img/ventures-overview.jpg"><img src="img/ventures-overview.jpg" alt="The Ventures owner tablet: tonight's sales, profit, staff on shift and alerts for a harbour bar" loading="lazy" width="2000" height="1137"></a><figcaption><b>The owner's tablet.</b> Tonight's sales, profit, staff on shift and what needs attention, in one screen.</figcaption></figure>
+      <figure class="shot rv"><a href="img/ventures-stock.jpg"><img src="img/ventures-stock.jpg" alt="Stock and orders page with margins and supplier orders" loading="lazy"></a><figcaption><b>Stock &amp; orders.</b> Margins per item, and orders on their way.</figcaption></figure>
+      <figure class="shot rv"><a href="img/ventures-books.jpg"><img src="img/ventures-books.jpg" alt="Books page with profit and loss, tax and audit heat" loading="lazy"></a><figcaption><b>The books.</b> Profit and loss, city tax, and how much attention they draw.</figcaption></figure>
+      <figure class="shot rv"><a href="img/ventures-group.jpg"><img src="img/ventures-group.jpg" alt="Group view across several businesses" loading="lazy"></a><figcaption><b>Group view.</b> Run several businesses, move money between them.</figcaption></figure>
+    </div>
+    <p class="rv" style="margin-top:14px;font-size:13px;color:var(--dim)">Screens shown with sample data. Click a screen to see it full size.</p>
   </div>
 </section>
 
